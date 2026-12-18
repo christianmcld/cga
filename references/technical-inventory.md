@@ -1194,3 +1194,22 @@ Every week, the CGA should research:
 5. New AI models that enable new robot capabilities
 
 Update this file and commit to the skill repo.
+
+
+---
+
+## Week of 2026-12-18
+
+*Recon notes: findings are from third-party blogs/aggregators, not primary changelogs. Verify before building.*
+
+### MCP Servers
+- No specific new server could be confirmed as launched this week. Discovery sources to check weekly: [MCP Market daily lists](https://mcpmarket.com/daily), [apitracker new MCPs](https://apitracker.io/new-mcps), [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers), the official MCP Registry.
+
+### Free APIs / Automation Tools
+- **Zapier MCP** — free tool calls for connecting AI agents to 10,000+ apps, promo reportedly through **2027-01-05** (per Zapier pricing page). Growth robot potential: one MCP endpoint to reach many apps; test before promo ends. Time-limited.
+- **Stepper (Paperform)** — AI-native workflow builder, 7-day trial then free plan. Launch date unconfirmed. Low priority; compare against n8n/Make.
+
+### API Changes
+- **X API:** pay-per-use pricing (launched Feb 2026); legacy Basic/Pro moved to it after Jun 1 / Sep 1 2026. Short notice on breaking changes is common (4 of 6 dated changes had <=5 days notice). Reads: 3,500/15min post lookup, 450/15min recent search.
+- **Meta Graph API v25** (Feb 2026) deprecated Page Reach/Impressions metrics; deprecations hit all versions ~3 months after the newest.
+- No new December 2026 deprecations found for YouTube/TikTok.
