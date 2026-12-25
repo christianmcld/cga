@@ -1213,3 +1213,25 @@ Update this file and commit to the skill repo.
 - **X API:** pay-per-use pricing (launched Feb 2026); legacy Basic/Pro moved to it after Jun 1 / Sep 1 2026. Short notice on breaking changes is common (4 of 6 dated changes had <=5 days notice). Reads: 3,500/15min post lookup, 450/15min recent search.
 - **Meta Graph API v25** (Feb 2026) deprecated Page Reach/Impressions metrics; deprecations hit all versions ~3 months after the newest.
 - No new December 2026 deprecations found for YouTube/TikTok.
+
+
+---
+
+## Week of 2026-12-25
+
+*Recon notes: third-party/aggregator sources only; verify against primary changelogs before building.*
+
+### MCP Servers
+- No new specific MCP server could be confirmed as launched this week. Directory pages (apitracker.io/new-mcps) show listing dates, not launch dates. Latest official MCP blog item (Nov 2026) concerns the spec release process / spec freeze, not a server. Keep checking [apitracker](https://apitracker.io/new-mcps), [MCP blog](https://blog.modelcontextprotocol.io/), [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers).
+
+### Free APIs / Automation Tools
+- **Zapier next-gen Zaps (AI-built/maintained) public beta** — opened ~Dec 1 2026. Every free account gets a Professional trial through **2026-12-31**; Zapier MCP tool calls free through **2027-01-05**. Growth robot potential: agent-built workflows wiring lead capture -> CRM -> outreach without manual config. Time-limited; BETA, may be unstable. Test before promos end.
+- Tines Starter Edition, Autom Mate Community Edition: free tiers surfaced in roundups; launch dates unconfirmed, low priority.
+
+### API Changes
+- **Meta Graph/Marketing API v26** (released 2026-07-29): v20.0 removed 2026-09-24; **v21.0 removed 2027-01-21** — audit any pinned v21 calls now.
+- **Instagram Hashtag Search API**: reported change capping top_media at 200 results and altering ranking (deadline ~mid-Feb 2027 per tracker dated Dec 17). Affects hashtag-research robots.
+- **Instagram API rate limit** reported at 200 calls/hour/account (unofficial reference).
+- **X API**: post price reportedly raised $0.01 -> $0.015 in Apr 2026; breaking changes often with <=5 days notice.
+- No new YouTube/TikTok deprecations found.
+- Sources: [Blotato API report](https://www.blotato.com/research/social-media-api-report), [Meta v26 blog](https://developers.facebook.com/blog/post/2026/07/29/introducing-graph-api-v26-and-marketing-api-v26/), [API deadlines tracker](https://bir.ch/ad-api-changes/deadlines/index.md), [Zapier beta coverage](https://unite.ai/zapier-opens-public-beta-for-agent-built-workflow-automation)
